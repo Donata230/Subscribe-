@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Button</title>
+</head>
+
+<body>
+  <h1>My Channel</h1>
+  
+  <p id="message">Please Subscribe</p>
+  
+  <button id="subscribeBtn">Subscribe</button>
+  
+  <style>
+  #subscribeBtn {
+    background: red;
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: none;
+    color: #ffffff;
+    font-size: 20px;
+  }
+    
+    #subscribeBtn.subscribed {
+      border: 1px solid green;
+      color: green;
+      background: #ffffff;
+    }
+    
+  </style>
+  
+  <script>
+  let btn = 
+    document.getElementById("subscribeBtn");
+    
+    btn.onclick = function(){
+      
+    document.getElementById("message").innerText ="Thanks for Subscribing";
+    btn.innerText ="Subscribed";
+    
+    btn.classList.add("subscribed")
+  }
+    
+  </script>
+</body>
+
+</html>
